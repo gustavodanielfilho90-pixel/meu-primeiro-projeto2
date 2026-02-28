@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>quiz para progamadores</title>
+    <meta name="description" content="um quiz interatvo para testar seus conhecimentos ">
+    <style>
+        html {
+            color: rgb(12, 11, 11); background-color: rgb(17, 218, 233);        }
+            h1 {
+                font-size: 70px; color: green;
+            }
+            body {
+                font-size: 30px;
+            }
+    </style>
+</head>
+<body>
+    <header>
+       <h1>Quiz interativo para progamadores</h1>
+        <p>Teste seus conhecimentos para programação e veja qual pontuação você consegue fazer</p>
+    </header>
+    <main>
+        <!--Introdução-->
+        <section>
+            <h2>Sobre o quiz</h2>
+            <p><strong>Este quiz</strong> foi desenvolvido para testar seus <em>conhecimentos em programação</em></p>
+            <p>Você encontrará diferentes tipos de prguntas, incluindo <br>múltipla escolha</p>
+            <p>Você poderá encontrar alguns acrônimos como <abbr title="Hiperext Markup language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr></p>
+        </section>
+        <!--Pergunta 1: Múltipla escolha-->
+        <section>
+        <h2>Pergunta 1: Qual linguagem é usada para estruturar páginas web?</h2>
+        <form>
+             <input type="radio" value="Phyton" id="p1a" name="Pergunta1"> <label for="p1a">Python</label><br>
+             <input type="radio" value="HTML" id="p1b" name="Pergunta1"> <label for="p1b">HTML</label><br>
+             <input type="radio" value="Java" id="p1c" name="Pergunta1"> <label for="p1c">Java</label><br>
+             <input type="radio" value="Ruby" id="p1d" name="Pergunta1"> <label for="p1d">Ruby</label><br>
+        </form>
+        </section>
+        <!--Pergunta 2: texo-->
+        <section>
+            <h2>Pergunta 2: na URL https//www.google.com o trecho "google.com" é o _______</h2>
+            <form>
+            <input type="text" id="p2" name="Pergunta2" placeholder="Digite sua resposta..."> 
+            </form>
+        </section>
+        <!--Pergunta 3: senha-->
+        <section>
+            <h2>Pergunta 3: Escreva uma senha forte</h2>
+            <form>
+            <input type="password" id="p3" name="Pergunta3" placeholder="Digite uma senha...">
+            </form>
+        </section>
+        <!--Pergunta 4: data-->
+        <section>
+            <h2>Pergunta 4: em que ano o HTML lançou sua primeira versão?</h2>
+            <form>
+                <input type="date" id="p4" name="Pergunta4">
+            </form>
+        </section>
+        <!--pergunta 5: seleção múltipla-->
+        <section>
+            <h2>Pergunta 5: quais dessas tecnologias são consideradas linguagens de programação</h2>
+            <form>
+                <input type="checkbox" id="p5a" name="Pergunta5" value="Javascript"> <label for="p5a">Javascript</label><br>
+                <input type="checkbox" id="p5b" name="Pergunta5" value="HTML"> <label for="p5b">HTML</label><br>
+                <input type="checkbox" id="p5c" name="Pergunta5" value="Java"> <label for="p5c">Java</label><br>
+                <input type="checkbox" id="p5d" name="Pergunta5" value="CSS"> <label for="p5d">CSS</label><br>
+            </form>
+        </section>
+        <!--PERGUNA 6: upload de arquivo-->
+        <section>
+            <h2>Pergunta 6: faça um upload de um arquivo contendo código HTML</h2>
+            <form>
+                <input type="file" id="p6" name="Pergunta6">
+            </form>
+        </section>
+        <!--pergunta 7: menu suspenso-->
+        <section>
+            <h2>Pergunta 7: selecione o atributo do input que define o seu tipo:</h2>
+            <form>
+                <select name="pergunta7" id="p7">
+                    <option value="id">id</option>
+                    <option value="type">type</option>
+                </select>
+            </form>
+        </section>
+        <!--pergunta 8: imagem-->
+        <section>
+            <h2>Pergunta 8: qual planeta está representado pela imagem abaixo:</h2>
+            <figure>
+            <img src="./imagens/download.jpeg" alt="imagem do planeta terra"><br>
+            <figcaption>imagem 1: imagem de um planeta</figcaption>
+            </figure>
+            <input type="text" id="p8" name="pergunta8" placeholder="digite sua resposta...">
+        </section>
+        <!--Tabela-->
+        <section>
+            <h2>Tabela</h2>
+              <table border="1">
+                <thead>
+                    <tr>
+                        <th>pontuação</th>
+                        <th>avaliação</th>
+                    </tr>
+                </thead>
+                    <tbody>
+                <tr>
+                    <td>00-02</td>
+                    <td>ruim</td>
+                </tr>
+                 <tr>
+                    <td>02-05</td>
+                    <td>bom</td>
+                </tr>
+                 <tr>
+                    <td>05-08</td>
+                    <td>ótimo</td>
+                </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">boa sorte na próxima!</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <!--lista de respostas-->
+        <section>
+            <h2>Verifique suas respostas</h2>
+             <details>
+                <summary>clique aqui para ver as respostas</summary>
+                <ol>
+                <li>HTML</li>
+                <li>Domínio</li>
+                <li>1991</li>
+                </ol>
+            </details>
+        </section>
+        <!--formulário-->
+        <section>
+            <h2>envie seu feedbadck</h2>
+            <form>
+                <fieldset>
+                    <legend>obrigado!</legend>
+                <label for="name">Nome:</label>
+                <input type="text" id="name" name="name" placeholder="digite aqui"><br>
+                <label for="email">email:</label>
+                <input type="email" id="email" name="email" placeholder="digite aqui"><br>
+                <label for="comentários">comentários</label><br>
+                <textarea name="comentários" id="comentários" rows="4" cols="50"></textarea>
+                 </fieldset>
+            </form>
+        </section>
+                                                          
+    </main>
+    <footer>
+        <p>finalmete acabou, para saber mais <a href="https://google.com" target="_blank">Clique aqui</a></p>
+    </footer>
+</body>
+
+</html>
